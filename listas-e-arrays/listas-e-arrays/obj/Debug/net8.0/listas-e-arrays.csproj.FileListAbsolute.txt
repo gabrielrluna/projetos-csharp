@@ -1,0 +1,14 @@
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\bin\Debug\net8.0\listas-e-arrays.exe
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\bin\Debug\net8.0\listas-e-arrays.deps.json
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\bin\Debug\net8.0\listas-e-arrays.runtimeconfig.json
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\bin\Debug\net8.0\listas-e-arrays.dll
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\bin\Debug\net8.0\listas-e-arrays.pdb
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\listas-e-arrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\listas-e-arrays.AssemblyInfoInputs.cache
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\listas-e-arrays.AssemblyInfo.cs
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\listas-e-arrays.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\listas-e-arrays.dll
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\refint\listas-e-arrays.dll
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\listas-e-arrays.pdb
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\listas-e-arrays.genruntimeconfig.cache
+C:\Users\gabriel.rluna2\source\repos\listas-e-arrays\listas-e-arrays\obj\Debug\net8.0\ref\listas-e-arrays.dll

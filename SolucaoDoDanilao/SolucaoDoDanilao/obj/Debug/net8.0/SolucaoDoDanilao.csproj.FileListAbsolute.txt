@@ -1,0 +1,14 @@
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\bin\Debug\net8.0\SolucaoDoDanilao.exe
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\bin\Debug\net8.0\SolucaoDoDanilao.deps.json
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\bin\Debug\net8.0\SolucaoDoDanilao.runtimeconfig.json
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\bin\Debug\net8.0\SolucaoDoDanilao.dll
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\bin\Debug\net8.0\SolucaoDoDanilao.pdb
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\SolucaoDoDanilao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\SolucaoDoDanilao.AssemblyInfoInputs.cache
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\SolucaoDoDanilao.AssemblyInfo.cs
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\SolucaoDoDanilao.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\SolucaoDoDanilao.dll
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\refint\SolucaoDoDanilao.dll
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\SolucaoDoDanilao.pdb
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\SolucaoDoDanilao.genruntimeconfig.cache
+C:\Users\gabriel.rluna2\source\repos\SolucaoDoDanilao\SolucaoDoDanilao\obj\Debug\net8.0\ref\SolucaoDoDanilao.dll

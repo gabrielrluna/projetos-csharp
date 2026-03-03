@@ -1,0 +1,16 @@
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\bin\Debug\net8.0-windows\formteste.exe
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\bin\Debug\net8.0-windows\formteste.deps.json
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\bin\Debug\net8.0-windows\formteste.runtimeconfig.json
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\bin\Debug\net8.0-windows\formteste.dll
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\bin\Debug\net8.0-windows\formteste.pdb
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.Form1.resources
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.csproj.GenerateResource.cache
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.AssemblyInfoInputs.cache
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.AssemblyInfo.cs
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.dll
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\refint\formteste.dll
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.pdb
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\formteste.genruntimeconfig.cache
+C:\Users\gabriel.rluna2\source\repos\formteste\formteste\obj\Debug\net8.0-windows\ref\formteste.dll

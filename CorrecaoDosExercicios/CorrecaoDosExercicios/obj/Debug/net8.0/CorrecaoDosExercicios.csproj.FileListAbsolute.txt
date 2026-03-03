@@ -1,0 +1,14 @@
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\bin\Debug\net8.0\CorrecaoDosExercicios.exe
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\bin\Debug\net8.0\CorrecaoDosExercicios.deps.json
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\bin\Debug\net8.0\CorrecaoDosExercicios.runtimeconfig.json
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\bin\Debug\net8.0\CorrecaoDosExercicios.dll
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\bin\Debug\net8.0\CorrecaoDosExercicios.pdb
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\CorrecaoDosExercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\CorrecaoDosExercicios.AssemblyInfoInputs.cache
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\CorrecaoDosExercicios.AssemblyInfo.cs
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\CorrecaoDosExercicios.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\CorrecaoDosExercicios.dll
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\refint\CorrecaoDosExercicios.dll
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\CorrecaoDosExercicios.pdb
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\CorrecaoDosExercicios.genruntimeconfig.cache
+C:\Users\gabriel.rluna2\source\repos\CorrecaoDosExercicios\CorrecaoDosExercicios\obj\Debug\net8.0\ref\CorrecaoDosExercicios.dll

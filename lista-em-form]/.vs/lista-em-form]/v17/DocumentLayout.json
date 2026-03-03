@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6E054F-75FB-4C46-BB1C-C90616741308}|lista-em-form]\\lista-em-form].csproj|c:\\users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6E054F-75FB-4C46-BB1C-C90616741308}|lista-em-form]\\lista-em-form].csproj|solutionrelative:lista-em-form]\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6E054F-75FB-4C46-BB1C-C90616741308}|lista-em-form]\\lista-em-form].csproj|c:\\users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6E054F-75FB-4C46-BB1C-C90616741308}|lista-em-form]\\lista-em-form].csproj|solutionrelative:lista-em-form]\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6E054F-75FB-4C46-BB1C-C90616741308}|lista-em-form]\\lista-em-form].csproj|C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E6E054F-75FB-4C46-BB1C-C90616741308}|lista-em-form]\\lista-em-form].csproj|solutionrelative:lista-em-form]\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "lista-em-form]\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\Form1.Designer.cs",
+              "RelativeToolTip": "lista-em-form]\\Form1.Designer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAApwDQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:03:24.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\Form1.cs",
+              "RelativeDocumentMoniker": "lista-em-form]\\Form1.cs",
+              "ToolTip": "C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\Form1.cs",
+              "RelativeToolTip": "lista-em-form]\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T00:11:18.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\Form1.cs",
+              "RelativeDocumentMoniker": "lista-em-form]\\Form1.cs",
+              "ToolTip": "C:\\Users\\gabriel.rluna2\\source\\repos\\lista-em-form]\\lista-em-form]\\Form1.cs [Projeto]*",
+              "RelativeToolTip": "lista-em-form]\\Form1.cs [Projeto]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T00:03:59.518Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

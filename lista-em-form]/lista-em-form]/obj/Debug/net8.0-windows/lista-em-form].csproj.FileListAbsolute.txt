@@ -1,0 +1,16 @@
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\bin\Debug\net8.0-windows\lista-em-form].exe
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\bin\Debug\net8.0-windows\lista-em-form].deps.json
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\bin\Debug\net8.0-windows\lista-em-form].runtimeconfig.json
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\bin\Debug\net8.0-windows\lista-em-form].dll
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\bin\Debug\net8.0-windows\lista-em-form].pdb
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].csproj.GenerateResource.cache
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].AssemblyInfoInputs.cache
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].AssemblyInfo.cs
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].csproj.CoreCompileInputs.cache
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].dll
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\refint\lista-em-form].dll
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].pdb
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\lista-em-form].genruntimeconfig.cache
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\ref\lista-em-form].dll
+C:\Users\gabriel.rluna2\source\repos\lista-em-form]\lista-em-form]\obj\Debug\net8.0-windows\Teste2.resources

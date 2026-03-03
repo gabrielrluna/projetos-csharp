@@ -1,0 +1,16 @@
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\bin\Debug\net8.0-windows\exercicios-corrigidos.exe
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\bin\Debug\net8.0-windows\exercicios-corrigidos.deps.json
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\bin\Debug\net8.0-windows\exercicios-corrigidos.runtimeconfig.json
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\bin\Debug\net8.0-windows\exercicios-corrigidos.dll
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\bin\Debug\net8.0-windows\exercicios-corrigidos.pdb
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios_corrigidos.box_geral.resources
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.csproj.GenerateResource.cache
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.AssemblyInfoInputs.cache
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.AssemblyInfo.cs
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.dll
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\refint\exercicios-corrigidos.dll
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.pdb
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\exercicios-corrigidos.genruntimeconfig.cache
+C:\Users\gabriel.rluna2\source\repos\exercicios-corrigidos\exercicios-corrigidos\obj\Debug\net8.0-windows\ref\exercicios-corrigidos.dll
